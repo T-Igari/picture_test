@@ -1,4 +1,4 @@
 import streamlit as st
 
-st.image("test2.JPG")
+st.image("test.gif")
 st.write("aaa")
